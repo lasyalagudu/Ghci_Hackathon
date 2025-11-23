@@ -1,0 +1,49 @@
+======================================================================
+🛡️  ROBUSTNESS TESTING REPORT
+======================================================================
+
+1. NOISE ROBUSTNESS ANALYSIS
+----------------------------------------------------------------------
+Noise Level     F1-Score     Accuracy     F1 Degrad.     
+----------------------------------------------------------------------
+0%              0.983        0.987        0.000          
+5%              0.969        0.974        0.015          
+10%             0.895        0.909        0.088          
+20%             0.791        0.802        0.193          
+30%             0.650        0.655        0.333          
+
+2. INPUT VARIATION ROBUSTNESS
+----------------------------------------------------------------------
+Variation            F1-Score     Accuracy     Avg Conf    
+----------------------------------------------------------------------
+original             0.983        0.987        0.750       
+truncated            0.737        0.746        0.547       
+lowercase            0.983        0.987        0.750       
+uppercase            0.983        0.987        0.750       
+extra_spaces         0.983        0.987        0.750       
+special_chars        0.866        0.875        0.585       
+character_noise      0.894        0.905        0.650       
+
+3. EDGE CASE HANDLING
+----------------------------------------------------------------------
+✅ Empty string              
+   → Shopping (conf: 0.11)
+✅ Single character          
+   → Shopping (conf: 0.11)
+✅ Only numbers              
+   → Coffee/Dining (conf: 0.24)
+✅ Only special chars        
+   → Shopping (conf: 0.11)
+✅ Very long text            
+   → Insurance (conf: 0.21)
+✅ Abbreviations             
+   → Shopping (conf: 0.34)
+✅ Unicode characters        
+   → Transport (conf: 0.17)
+
+4. ROBUSTNESS SUMMARY
+----------------------------------------------------------------------
+⚠️ Moderate noise tolerance - consider robustness improvements
+⚠️ Some sensitivity to input variations detected
+
+======================================================================

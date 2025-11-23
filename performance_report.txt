@@ -1,0 +1,39 @@
+======================================================================
+⚡ PERFORMANCE BENCHMARK REPORT
+======================================================================
+
+1. LATENCY ANALYSIS (Single Transaction)
+----------------------------------------------------------------------
+  Mean Latency:       113.64 ms
+  Median Latency:     112.93 ms
+  P95 Latency:        133.82 ms
+  P99 Latency:        148.81 ms
+  Std Dev:            15.20 ms
+
+2. THROUGHPUT ANALYSIS (Batch Processing)
+----------------------------------------------------------------------
+Batch Size      Avg Time (s)    Throughput (TPS)     Time/Txn (ms)  
+----------------------------------------------------------------------
+1               0.114           8.8                  114.02         
+10              0.169           59.2                 16.88          
+50              0.295           169.7                5.89           
+100             0.338           295.9                3.38           
+
+3. MEMORY USAGE ANALYSIS
+----------------------------------------------------------------------
+  Baseline Memory:    200.71 MB
+  Peak Memory:        200.77 MB
+  Memory Used:        0.06 MB
+  Per Transaction:    0.26 KB
+
+4. SUMMARY & RECOMMENDATIONS
+----------------------------------------------------------------------
+⚠️ Moderate latency - acceptable for batch processing
+✅ Good throughput - suitable for medium-scale applications
+
+Recommendations:
+• Use batch processing (100-500 transactions) for optimal throughput
+• Consider caching for frequently seen transaction patterns
+• Monitor memory usage in production for sustained loads
+
+======================================================================

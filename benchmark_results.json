@@ -1,0 +1,41 @@
+{
+  "timestamp": "2025-11-03 17:04:53",
+  "num_test_samples": 232,
+  "latency": {
+    "mean_ms": 228.93428600393236,
+    "median_ms": 224.32385006686673,
+    "p95_ms": 278.38492504670285,
+    "p99_ms": 290.9615929413123,
+    "min_ms": 176.50840000715107,
+    "max_ms": 323.83879995904863,
+    "std_ms": 27.218707756787346
+  },
+  "throughput": {
+    "1": {
+      "avg_time_sec": 0.11292597199673765,
+      "throughput_tps": 8.855358801152398,
+      "time_per_transaction_ms": 112.92597199673764
+    },
+    "10": {
+      "avg_time_sec": 0.10387840003240853,
+      "throughput_tps": 96.26640376517301,
+      "time_per_transaction_ms": 10.387840003240852
+    },
+    "50": {
+      "avg_time_sec": 0.12861449999036267,
+      "throughput_tps": 388.75865476868154,
+      "time_per_transaction_ms": 2.5722899998072535
+    },
+    "100": {
+      "avg_time_sec": 0.1456355000846088,
+      "throughput_tps": 686.6457693481584,
+      "time_per_transaction_ms": 1.456355000846088
+    }
+  },
+  "memory": {
+    "baseline_mb": 200.71484375,
+    "peak_mb": 200.71484375,
+    "used_mb": 0.0,
+    "per_transaction_kb": 0.0
+  }
+}

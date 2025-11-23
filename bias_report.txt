@@ -1,0 +1,60 @@
+======================================================================
+⚖️  BIAS DETECTION AND FAIRNESS ANALYSIS REPORT
+======================================================================
+
+1. AMOUNT-BASED BIAS ANALYSIS
+----------------------------------------------------------------------
+Bias Score (std dev of F1 across amount ranges): 0.0595
+Interpretation: ⚠️ Moderate bias - Some variation in performance across amount ranges
+
+  $0-20:
+    Samples: 4
+    F1-Score: 1.000
+    Accuracy: 1.000
+
+  $20-50:
+    Samples: 38
+    F1-Score: 0.851
+    Accuracy: 0.921
+
+  $50-100:
+    Samples: 50
+    F1-Score: 1.000
+    Accuracy: 1.000
+
+  $100-200:
+    Samples: 51
+    F1-Score: 1.000
+    Accuracy: 1.000
+
+  $200+:
+    Samples: 89
+    F1-Score: 1.000
+    Accuracy: 1.000
+
+2. CATEGORY BALANCE ANALYSIS
+----------------------------------------------------------------------
+F1 Variance: 0.0007
+Min F1: 0.923
+Max F1: 1.000
+Interpretation: ✅ Well balanced - Consistent performance across categories
+
+3. MERCHANT CHARACTERISTICS ANALYSIS
+----------------------------------------------------------------------
+  has_number:
+    False: F1=0.992 (n=185)
+    True: F1=0.981 (n=47)
+
+  has_special_char:
+    False: F1=0.983 (n=232)
+
+  length_category:
+    short: F1=0.981 (n=192)
+    medium: F1=1.000 (n=40)
+
+4. RECOMMENDATIONS
+----------------------------------------------------------------------
+• Consider stratified sampling to balance amount ranges in training data
+• Incorporate amount-based features into the model
+
+======================================================================
